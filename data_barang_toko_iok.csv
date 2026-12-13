@@ -1,202 +1,202 @@
 code,name,selling_price,initial_stock
-BRG-001,Beras Premium 5kg,90000,0
-BRG-002,Gula Pasir 1kg,10000,0
-BRG-003,Minyak Goreng Kiloan,20000,0
-BRG-004,Indomie Goreng,3500,0
-BRG-005,Indomie Ayam Bawang,3500,0
-BRG-006,Sarimi Isi 2 Kuah,5000,0
-BRG-007,Mie Sedaap Goreng,3500,0
-BRG-008,Sukses Isi 2 Ayam Kremes,5000,0
-BRG-009,Kecap Indofood 2k,2500,0
-BRG-010,Kecap Sedaap 2k,2500,0
-BRG-011,Telur Ayam Ras 1kg,30000,0
-BRG-012,Garam Halus Bata,2500,0
-BRG-013,Gas Elpiji 3kg,21000,0
-BRG-014,Teh Bubuk Dandang,4500,0
-BRG-015,Teh Bubuk 2Tang,4000,0
-BRG-016,Teh Bubuk Tong Tji,5000,0
-BRG-017,Kopi Kapal Api Mix,2000,0
-BRG-018,Kopi Kapal Api Mini,1500,0
-BRG-019,Kopi Top Gula Aren,2500,0
-BRG-020,Kopi Good Day Cappuccino,2500,0
-BRG-021,Susu Indomilk Sachet,2500,0
-BRG-022,Susu Frisian Flag Sachet,2500,0
-BRG-023,Susu Tiga Sapi Kaleng,12500,0
-BRG-024,Susu Indomilk Kaleng,13000,0
-BRG-025,Galon Le Minerale,22000,0
-BRG-026,Galon Aqua,23000,0
-BRG-027,Sabun Batang Lifebuoy,4500,0
-BRG-028,Sabun Batang Shinzui,5000,0
-BRG-029,Sabun Batang Giv,3500,0
-BRG-030,Sabun Cair Shinzui 5k,5000,0
-BRG-031,Pasta Gigi Pepsodent,11000,0
-BRG-032,Pasta Gigi Ciptadent,9500,0
-BRG-033,Shampo Pantene Sachet,1500,0
-BRG-034,Shampo Lifebuoy Sachet,1500,0
-BRG-035,Sunlight 2k,2500,0
-BRG-036,Sunlight 5k,6000,0
-BRG-037,Liquid Vape 500,16000,0
-BRG-038,Pampers MamyPoko L isi 3,7000,0
-BRG-039,Pampers MamyPoko XL isi 3,7500,0
-BRG-040,Pampers Dewasa Happy L,45000,0
-BRG-041,Aqua 600ml,4000,0
-BRG-042,Le Minerale 600ml,4000,0
-BRG-043,Roti Aoka,3500,0
-BRG-044,Tolak Angin Cair,5000,0
-BRG-045,Promag,10500,0
-BRG-046,Bodrex,11500,0
-BRG-047,Luwak White Koffie Sachet,2500,0
-BRG-048,Saus ABC Sachet,8500,0
-BRG-049,Tisu Paseo 250 sheet,13500,0
-BRG-050,Daia Sachet 5k,6000,0
-BRG-051,Mie Gaga Jalapeno,3500,0
-BRG-052,Kertas Nasi Hebat,12500,0
-BRG-053,Minyak Botol Rizqi,17000,0
-BRG-054,Minyak Botol Hemart,18500,0
-BRG-055,Gandum Segitiga Biru,13000,0
-BRG-056,Pati / Tepung Kanji,11000,0
-BRG-057,Tepung Beras Rose Brand,9500,0
-BRG-058,Tepung Tapioka,10000,0
-BRG-059,Gula Merah Aren,19000,0
-BRG-060,Micin Sasa,6000,0
-BRG-061,Masako Ayam,1000,0
-BRG-062,Royco Sapi,1000,0
-BRG-063,Ladaku Merica Bubuk,1500,0
-BRG-064,Blueband Sachet,6500,0
-BRG-065,Mie Kering Eko,3500,0
-BRG-066,Bihun Padamu,8500,0
-BRG-067,Krupuk Mentah,6000,0
-BRG-068,Softex Charm,9000,0
-BRG-069,Pop Mie Ayam,6000,0
-BRG-070,Plastik PE Kiloan,13000,0
-BRG-071,Cup Es Teh,11000,0
-BRG-072,Teh Pucuk Harum 350ml,4500,0
-BRG-073,Floridina Orange,4000,0
-BRG-074,Ultra Milk Coklat 250ml,7500,0
-BRG-075,Kara 65ml,4500,0
-BRG-076,Terasi ABC Sachet,1000,0
-BRG-077,Ketumbar Bubuk Desaku,1500,0
-BRG-078,Kunyit Bubuk Desaku,1500,0
-BRG-079,Sajiku Tepung Bumbu,3000,0
-BRG-080,Tepung Panir Mamasuka,7500,0
-BRG-081,Forvita Sachet,6000,0
-BRG-082,Ceres Coklat 90gr,12500,0
-BRG-083,Morin Strawberry,14000,0
-BRG-084,Roti Tawar Sari Roti,16000,0
-BRG-085,Biskuit Roma Kelapa,11500,0
-BRG-086,Wafer Tango Coklat,2500,0
-BRG-087,Nabati Keju,2500,0
-BRG-088,Daia 850gr,17500,0
-BRG-089,Rinso Anti Noda 400gr,11500,0
-BRG-090,Soklin Liquid Pouch,14500,0
-BRG-091,Wipol Pouch,14000,0
-BRG-092,Mama Lemon Pouch,12500,0
-BRG-093,Baygon Bakar,5000,0
-BRG-094,Hit Kaleng Orange,27000,0
-BRG-095,Clear Botol Sedang,23000,0
-BRG-096,Garnier Men Facial Wash,29000,0
-BRG-097,Laurier Relax Night,16500,0
-BRG-098,Ciptadent Sikat Gigi isi 3,12500,0
-BRG-099,Rexona Sachet,2500,0
-BRG-100,Kapas Selection,7500,0
-BRG-101,Minyak Kayu Putih Cap Lang,13000,0
-BRG-102,Tepung Bumbu Kobe,3000,0
-BRG-103,Snack Chiki Ball,2500,0
-BRG-104,Sedotan Steril,7000,0
-BRG-105,Sirup Marjan Squash,12500,0
-BRG-106,Snack Kingkong,2500,0
-BRG-107,Kispray Sachet,1500,0
-BRG-108,Baterai ABC Besar,13500,0
-BRG-109,Handbody Marina,9500,0
-BRG-110,Viva Milk Cleanser,8500,0
-BRG-111,Viva Air Mawar,8000,0
-BRG-112,Susu Bear Brand,11000,0
-BRG-113,Susu Colagena,11500,0
-BRG-114,Vit Gelas,1000,0
-BRG-115,Teh Gelas,1500,0
-BRG-116,Minuman Badak Botol,8500,0
-BRG-117,Mizone,5500,0
-BRG-118,Racik Nasi Goreng,2500,0
-BRG-119,Energen Coklat,2500,0
-BRG-120,Susu Dancow Sachet,4500,0
-BRG-121,Soklin Lantai,12000,0
-BRG-122,Sosis So Nice,1500,0
-BRG-123,Buku Tulis Sidu,4500,0
-BRG-124,Pulpen Standard AE7,3000,0
-BRG-125,Pensil 2B Faber Castell,5000,0
-BRG-126,Penghapus Joyko,2500,0
-BRG-127,Lem Glukol,3000,0
-BRG-128,Lakban Hitam Daimaru,13500,0
-BRG-129,Gembok Kenmaster,16000,0
-BRG-130,Paku Payung,3500,0
-BRG-131,Korek Tokai,3000,0
-BRG-132,Tali Rafia Roll,11000,0
-BRG-133,Swallow Kamper,16000,0
-BRG-134,Sikat WC Lion Star,14000,0
-BRG-135,Spon Scotch Brite,7500,0
-BRG-136,Karet Gelang Kiloan,9000,0
-BRG-137,Tusuk Sate,6500,0
-BRG-138,Arang Batok,11000,0
-BRG-139,Hit Mat Elektrik,18500,0
-BRG-140,Semir Sepatu Kiwi,14500,0
-BRG-141,Gatsby Pomade,19000,0
-BRG-142,Bedak Kelly,9500,0
-BRG-143,Bedak Marcks,17500,0
-BRG-144,Cussons Cotton Bud,7500,0
-BRG-145,Tropicana Slim,24000,0
-BRG-146,SGM Eksplor 1+,18500,0
-BRG-147,Sirup Marjan Melon,22500,0
-BRG-148,Nutrijell Coklat,6000,0
-BRG-149,Agar-agar Swallow,5500,0
-BRG-150,Kopiko Toples,29000,0
-BRG-151,Gillette Blue,8500,0
-BRG-152,Masker Sensi Eceran,1500,0
-BRG-153,Jas Hujan Kresek,11000,0
-BRG-154,Sampoerna A Mild (16),37000,0
-BRG-155,Gudang Garam Surya 16,37000,0
-BRG-156,Djarum Super (16),36000,0
-BRG-157,LA Bold (20),36000,0
-BRG-158,Gudang Garam International (12),28000,0
-BRG-159,Sukun Executive (16),27000,0
-BRG-160,Juara Teh Manis (12),21000,0
-BRG-161,Gudang Garam Merah (12),19000,0
-BRG-162,Sampoerna Kretek Hijau (12),19000,0
-BRG-163,Djarum Coklat (12),19000,0
-BRG-164,Djarum 76 (12),18000,0
-BRG-165,Twizz (12),17500,0
-BRG-166,Aroma Bold (12/16),17000,0
-BRG-167,HS Merah / Mild (12/16),15000,0
-BRG-168,LA Lights (16),35000,0
-BRG-169,Djarum Super MLD (16),32000,0
-BRG-170,U Mild (16),29500,0
-BRG-171,Dji Sam Soe Magnum Filter (12),28000,0
-BRG-172,Clas Mild (16),28000,0
-BRG-173,Surya Pro Mild (16),28000,0
-BRG-174,GG Mild (16),27000,0
-BRG-175,Dji Sam Soe Kretek / Kuning (12),24000,0
-BRG-176,Sukun Merah (12),18000,0
-BRG-177,Aroma Mile (16),17000,0
-BRG-178,Sejati (12),16000,0
-BRG-179,Jazy Bold (12/16),14000,0
-BRG-180,Djarum Black (16),35000,0
-BRG-181,Wismilak Diplomat (16),33500,0
-BRG-182,Wismilak Diplomat Mild (16),31000,0
-BRG-183,Gudang Garam Signature (12),27000,0
-BRG-184,Grendel Biru (12),17000,0
-BRG-185,Galan (12),16000,0
-BRG-186,Gudang Garam Patra (12),15000,0
-BRG-187,Panamas (12),15000,0
-BRG-188,Gajah Baru (12),15000,0
-BRG-189,Gudang Baru (12),15000,0
-BRG-190,Minak Djinggo (12),15000,0
-BRG-191,Milku Coklat 200ml,4000,0
-BRG-192,Milku Stroberi 200ml,4000,0
-BRG-193,Milku Putih 200ml,4000,0
-BRG-194,Es Krim Wall's Paddle Pop Rainbow,4500,0
-BRG-195,Es Krim Wall's Feast Coklat,7000,0
-BRG-196,Es Krim Wall's Paddle Pop Choco Magma,4500,0
-BRG-197,Es Krim Wall's Dung Dung Kacang Hijau,4000,0
-BRG-198,Es Krim Wall's Populaire Cup Coklat Vanila,6000,0
-BRG-199,Es Krim Wall's Cornetto Disc Coklat,12500,0
-BRG-200,Es Krim Wall's Magnum Classic,18500,0
-BRG-201,Es Krim Wall's Neapolitan Box 350ml,25000,0
+BRG-001,Beras Premium 5kg,90000,670
+BRG-002,Gula Pasir 1kg,10000,1030
+BRG-003,Minyak Goreng Kiloan,20000,700
+BRG-004,Indomie Goreng,3500,690
+BRG-005,Indomie Ayam Bawang,3500,530
+BRG-006,Sarimi Isi 2 Kuah,5000,1670
+BRG-007,Mie Sedaap Goreng,3500,950
+BRG-008,Sukses Isi 2 Ayam Kremes,5000,1580
+BRG-009,Kecap Indofood 2k,2500,1060
+BRG-010,Kecap Sedaap 2k,2500,820
+BRG-011,Telur Ayam Ras 1kg,30000,1150
+BRG-012,Garam Halus Bata,2500,1360
+BRG-013,Gas Elpiji 3kg,21000,640
+BRG-014,Teh Bubuk Dandang,4500,1070
+BRG-015,Teh Bubuk 2Tang,4000,1620
+BRG-016,Teh Bubuk Tong Tji,5000,670
+BRG-017,Kopi Kapal Api Mix,2000,1260
+BRG-018,Kopi Kapal Api Mini,1500,660
+BRG-019,Kopi Top Gula Aren,2500,1180
+BRG-020,Kopi Good Day Cappuccino,2500,1080
+BRG-021,Susu Indomilk Sachet,2500,1060
+BRG-022,Susu Frisian Flag Sachet,2500,1320
+BRG-023,Susu Tiga Sapi Kaleng,12500,980
+BRG-024,Susu Indomilk Kaleng,13000,660
+BRG-025,Galon Le Minerale,22000,1660
+BRG-026,Galon Aqua,23000,1560
+BRG-027,Sabun Batang Lifebuoy,4500,1000
+BRG-028,Sabun Batang Shinzui,5000,570
+BRG-029,Sabun Batang Giv,3500,1150
+BRG-030,Sabun Cair Shinzui 5k,5000,940
+BRG-031,Pasta Gigi Pepsodent,11000,1250
+BRG-032,Pasta Gigi Ciptadent,9500,1510
+BRG-033,Shampo Pantene Sachet,1500,1490
+BRG-034,Shampo Lifebuoy Sachet,1500,1030
+BRG-035,Sunlight 2k,2500,1110
+BRG-036,Sunlight 5k,6000,1520
+BRG-037,Liquid Vape 500,16000,1610
+BRG-038,Pampers MamyPoko L isi 3,7000,560
+BRG-039,Pampers MamyPoko XL isi 3,7500,850
+BRG-040,Pampers Dewasa Happy L,45000,590
+BRG-041,Aqua 600ml,4000,1510
+BRG-042,Le Minerale 600ml,4000,500
+BRG-043,Roti Aoka,3500,1820
+BRG-044,Tolak Angin Cair,5000,1360
+BRG-045,Promag,10500,780
+BRG-046,Bodrex,11500,1070
+BRG-047,Luwak White Koffie Sachet,2500,900
+BRG-048,Saus ABC Sachet,8500,1250
+BRG-049,Tisu Paseo 250 sheet,13500,880
+BRG-050,Daia Sachet 5k,6000,820
+BRG-051,Mie Gaga Jalapeno,3500,1800
+BRG-052,Kertas Nasi Hebat,12500,180
+BRG-053,Minyak Botol Rizqi,17000,210
+BRG-054,Minyak Botol Hemart,18500,170
+BRG-055,Gandum Segitiga Biru,13000,105
+BRG-056,Pati / Tepung Kanji,11000,105
+BRG-057,Tepung Beras Rose Brand,9500,130
+BRG-058,Tepung Tapioka,10000,260
+BRG-059,Gula Merah Aren,19000,290
+BRG-060,Micin Sasa,6000,270
+BRG-061,Masako Ayam,1000,140
+BRG-062,Royco Sapi,1000,300
+BRG-063,Ladaku Merica Bubuk,1500,260
+BRG-064,Blueband Sachet,6500,150
+BRG-065,Mie Kering Eko,3500,280
+BRG-066,Bihun Padamu,8500,170
+BRG-067,Krupuk Mentah,6000,280
+BRG-068,Softex Charm,9000,95
+BRG-069,Pop Mie Ayam,6000,260
+BRG-070,Plastik PE Kiloan,13000,240
+BRG-071,Cup Es Teh,11000,320
+BRG-072,Teh Pucuk Harum 350ml,4500,290
+BRG-073,Floridina Orange,4000,210
+BRG-074,Ultra Milk Coklat 250ml,7500,300
+BRG-075,Kara 65ml,4500,230
+BRG-076,Terasi ABC Sachet,1000,100
+BRG-077,Ketumbar Bubuk Desaku,1500,120
+BRG-078,Kunyit Bubuk Desaku,1500,210
+BRG-079,Sajiku Tepung Bumbu,3000,160
+BRG-080,Tepung Panir Mamasuka,7500,230
+BRG-081,Forvita Sachet,6000,180
+BRG-082,Ceres Coklat 90gr,12500,220
+BRG-083,Morin Strawberry,14000,120
+BRG-084,Roti Tawar Sari Roti,16000,95
+BRG-085,Biskuit Roma Kelapa,11500,130
+BRG-086,Wafer Tango Coklat,2500,150
+BRG-087,Nabati Keju,2500,140
+BRG-088,Daia 850gr,17500,170
+BRG-089,Rinso Anti Noda 400gr,11500,180
+BRG-090,Soklin Liquid Pouch,14500,280
+BRG-091,Wipol Pouch,14000,130
+BRG-092,Mama Lemon Pouch,12500,100
+BRG-093,Baygon Bakar,5000,105
+BRG-094,Hit Kaleng Orange,27000,95
+BRG-095,Clear Botol Sedang,23000,260
+BRG-096,Garnier Men Facial Wash,29000,115
+BRG-097,Laurier Relax Night,16500,270
+BRG-098,Ciptadent Sikat Gigi isi 3,12500,210
+BRG-099,Rexona Sachet,2500,170
+BRG-100,Kapas Selection,7500,280
+BRG-101,Minyak Kayu Putih Cap Lang,13000,280
+BRG-102,Tepung Bumbu Kobe,3000,180
+BRG-103,Snack Chiki Ball,2500,30
+BRG-104,Sedotan Steril,7000,20
+BRG-105,Sirup Marjan Squash,12500,45
+BRG-106,Snack Kingkong,2500,15
+BRG-107,Kispray Sachet,1500,50
+BRG-108,Baterai ABC Besar,13500,50
+BRG-109,Handbody Marina,9500,20
+BRG-110,Viva Milk Cleanser,8500,30
+BRG-111,Viva Air Mawar,8000,45
+BRG-112,Susu Bear Brand,11000,30
+BRG-113,Susu Colagena,11500,50
+BRG-114,Vit Gelas,1000,55
+BRG-115,Teh Gelas,1500,15
+BRG-116,Minuman Badak Botol,8500,30
+BRG-117,Mizone,5500,50
+BRG-118,Racik Nasi Goreng,2500,55
+BRG-119,Energen Coklat,2500,25
+BRG-120,Susu Dancow Sachet,4500,30
+BRG-121,Soklin Lantai,12000,15
+BRG-122,Sosis So Nice,1500,25
+BRG-123,Buku Tulis Sidu,4500,20
+BRG-124,Pulpen Standard AE7,3000,20
+BRG-125,Pensil 2B Faber Castell,5000,40
+BRG-126,Penghapus Joyko,2500,15
+BRG-127,Lem Glukol,3000,20
+BRG-128,Lakban Hitam Daimaru,13500,35
+BRG-129,Gembok Kenmaster,16000,40
+BRG-130,Paku Payung,3500,35
+BRG-131,Korek Tokai,3000,10
+BRG-132,Tali Rafia Roll,11000,30
+BRG-133,Swallow Kamper,16000,50
+BRG-134,Sikat WC Lion Star,14000,55
+BRG-135,Spon Scotch Brite,7500,20
+BRG-136,Karet Gelang Kiloan,9000,25
+BRG-137,Tusuk Sate,6500,25
+BRG-138,Arang Batok,11000,40
+BRG-139,Hit Mat Elektrik,18500,25
+BRG-140,Semir Sepatu Kiwi,14500,15
+BRG-141,Gatsby Pomade,19000,45
+BRG-142,Bedak Kelly,9500,40
+BRG-143,Bedak Marcks,17500,25
+BRG-144,Cussons Cotton Bud,7500,25
+BRG-145,Tropicana Slim,24000,15
+BRG-146,SGM Eksplor 1+,18500,35
+BRG-147,Sirup Marjan Melon,22500,50
+BRG-148,Nutrijell Coklat,6000,20
+BRG-149,Agar-agar Swallow,5500,25
+BRG-150,Kopiko Toples,29000,10
+BRG-151,Gillette Blue,8500,30
+BRG-152,Masker Sensi Eceran,1500,40
+BRG-153,Jas Hujan Kresek,11000,20
+BRG-154,Sampoerna A Mild (16),37000,740
+BRG-155,Gudang Garam Surya 16,37000,660
+BRG-156,Djarum Super (16),36000,380
+BRG-157,LA Bold (20),36000,680
+BRG-158,Gudang Garam International (12),28000,710
+BRG-159,Sukun Executive (16),27000,670
+BRG-160,Juara Teh Manis (12),21000,550
+BRG-161,Gudang Garam Merah (12),19000,520
+BRG-162,Sampoerna Kretek Hijau (12),19000,480
+BRG-163,Djarum Coklat (12),19000,580
+BRG-164,Djarum 76 (12),18000,860
+BRG-165,Twizz (12),17500,680
+BRG-166,Aroma Bold (12/16),17000,770
+BRG-167,HS Merah / Mild (12/16),15000,450
+BRG-168,LA Lights (16),35000,250
+BRG-169,Djarum Super MLD (16),32000,250
+BRG-170,U Mild (16),29500,210
+BRG-171,Dji Sam Soe Magnum Filter (12),28000,115
+BRG-172,Clas Mild (16),28000,240
+BRG-173,Surya Pro Mild (16),28000,120
+BRG-174,GG Mild (16),27000,270
+BRG-175,Dji Sam Soe Kretek / Kuning (12),24000,230
+BRG-176,Sukun Merah (12),18000,130
+BRG-177,Aroma Mile (16),17000,160
+BRG-178,Sejati (12),16000,240
+BRG-179,Jazy Bold (12/16),14000,105
+BRG-180,Djarum Black (16),35000,35
+BRG-181,Wismilak Diplomat (16),33500,25
+BRG-182,Wismilak Diplomat Mild (16),31000,15
+BRG-183,Gudang Garam Signature (12),27000,40
+BRG-184,Grendel Biru (12),17000,10
+BRG-185,Galan (12),16000,10
+BRG-186,Gudang Garam Patra (12),15000,40
+BRG-187,Panamas (12),15000,25
+BRG-188,Gajah Baru (12),15000,10
+BRG-189,Gudang Baru (12),15000,45
+BRG-190,Minak Djinggo (12),15000,40
+BRG-191,Milku Coklat 200ml,4000,560
+BRG-192,Milku Stroberi 200ml,4000,480
+BRG-193,Milku Putih 200ml,4000,180
+BRG-194,Es Krim Wall's Paddle Pop Rainbow,4500,520
+BRG-195,Es Krim Wall's Feast Coklat,7000,430
+BRG-196,Es Krim Wall's Paddle Pop Choco Magma,4500,240
+BRG-197,Es Krim Wall's Dung Dung Kacang Hijau,4000,190
+BRG-198,Es Krim Wall's Populaire Cup Coklat Vanila,6000,180
+BRG-199,Es Krim Wall's Cornetto Disc Coklat,12500,120
+BRG-200,Es Krim Wall's Magnum Classic,18500,35
+BRG-201,Es Krim Wall's Neapolitan Box 350ml,25000,20
